@@ -1,0 +1,9 @@
+{
+  "name": "Basira - AI Assistant for the Blind",
+  "description": "A voice-controlled AI assistant for the blind providing real-time camera description, voice chatbot, and interactive voice maps.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
